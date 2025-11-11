@@ -1,0 +1,8 @@
+beautifulsoup4==4.12.3
+selenium==4.23.1
+webdriver-manager==4.0.2
+requests==2.32.3
+certifi==2024.8.30
+urllib3==2.2.3
+idna==3.7
+charset-normalizer==3.3.2
